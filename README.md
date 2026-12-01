@@ -11,8 +11,8 @@ Where are the motor vehicle collision crime hotspots for pedestrian fatalities i
 Do more motor vehicle collisions occur the day of the daylight-saving time shift compared to the average number of collisions on the corresponding day from the previous and following four weeks?
 What combination of factors leads to pedestrian fatalities due to motor vehicle accidents? 
 
-The first two questions are done utilizing the traffic collisions dataset and their code is under the traffic collisions and DST IPYNB files respectively.
-The last question uses the Killed and seriously injured dataset under the KSI IPYNB file. 
+The first two questions are done utilizing the traffic collisions dataset and their code is under the traffic collisions and DST_Final IPYNB files respectively.
+The last question uses the Killed and seriously injured dataset under the KSI_Final IPYNB file. 
 
 The code first runs an initial analysis of the dataset and tackles any missing values that need to be replaced or any data constraints faced with the dataset.
 After that the dataset is filtered so the relevant variables are selected to be analyzed to answer the research questions.
