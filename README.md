@@ -16,4 +16,9 @@ The last question uses the Killed and seriously injured dataset under the KSI_Fi
 
 The code first runs an initial analysis of the dataset and tackles any missing values that need to be replaced or any data constraints faced with the dataset.
 After that the dataset is filtered so the relevant variables are selected to be analyzed to answer the research questions.
-The next step is to evaluate how effective the baseline model is and if any modifications can be made. 
+
+The traffic collisions file results in a geospatial heatmap marking showing where the pedestrian fatalities in Toronto have occurred.
+The DST_Final file performs a hypothesis test to see if the collision numbers recorded on DST shift dates are significant different to the average collision numbers. The result is determined based on the p-value.
+
+Finally the KSI file experimented between different feature selection methods and association rule tools to determine which combination would yield the most accurate and informative results.
+The final model chosen was the feature selection being performed by using a variance threshold and the association rule method chosen was the apriori algorithm. 
